@@ -369,3 +369,16 @@ tr:hover {
     font-size: 25px;
     filter: drop-shadow(10px 10px 1.5px grey)
 }
+
+.slider {
+    width: 100%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.slider img {
+    diplay: block;
+    width: 90%;
+    height: 100%;
+    border-radius: 15px;
+}
