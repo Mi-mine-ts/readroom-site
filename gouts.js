@@ -3,8 +3,7 @@ const genre = [
 { nom: "Fantastique", nombre: 9 },
 { nom: "Horreur", nombre: 9 },
 { nom: "Romance", nombre: 9 },
-{ nom: "Dystopie", nombre: 2 },
-{ nom: "Scienc-Fiction", nombre: 1 }
+{ nom: "Dystopie", nombre: 2 }
 ]
 
 let lignesHTML = ""
